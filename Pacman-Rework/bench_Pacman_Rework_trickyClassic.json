@@ -1,0 +1,13 @@
+{
+  "#-of-ghosts-1-step-away": -2413.809847099712,
+  "#-of-scared-ghosts-1-step-away": 1492.6906863877266,
+  "bias": 236.4854279330742,
+  "capsule-distance-under-danger": -9.08393738505419,
+  "closest-food": -329.7321276829537,
+  "closest-scared-ghost": -194.90954509364428,
+  "dangerous-ghost-nearness": -1432.1211600902254,
+  "eats-food": 331.13707018605146,
+  "eats-scared-ghost": 327.90989630810395,
+  "has-capsule-path-under-danger": 111.1650547593882,
+  "scared-ghost-catchable-margin": 496.47807404856644
+}

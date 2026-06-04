@@ -1,0 +1,10 @@
+Layout Name,Approach,Win Rate (%),Avg. Completion Time (s),Avg. Score
+mediumClassic,Pacman,92.0,0.152,1222.624
+mediumClassic,Pacman-Ghost-Aware,79.0,0.422,1313.87
+mediumClassic,Pacman-Rework,78.0,0.466,1398.582
+smallClassic,Pacman,77.0,0.0692,697.69
+smallClassic,Pacman-Ghost-Aware,60.0,0.2183,476.9
+smallClassic,Pacman-Rework,66.0,0.2215,554.21
+trickyClassic,Pacman,61.0,0.2815,893.81
+trickyClassic,Pacman-Ghost-Aware,44.0,0.6913,1237.04
+trickyClassic,Pacman-Rework,44.0,0.6652,1371.98
